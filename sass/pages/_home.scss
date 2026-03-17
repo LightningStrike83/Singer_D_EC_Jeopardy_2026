@@ -43,7 +43,7 @@
     }
 }
 
-.question-text-con {
+.question-text-con, .answer-text-con {
     margin-top: 10px;
     position: relative;
     cursor: pointer;
@@ -51,12 +51,16 @@
     padding: 10px;
 }
 
-.question-text {
+.question-text, .answer-text {
     font-size: 10px;
     color: white;
     line-height: 15px;
     text-shadow: 1px 1px black;
     text-align: center;
+}
+
+.answer-text {
+    display: none;
 }
 
 .value {
@@ -109,12 +113,12 @@
     }
 }
 
-#question-con {
+#question-con, #answer-con {
     width: 100%;
     background-color: #060CE9;
 }
 
-#question-zoom-con, #daily-double-con, #fj-con-con, #fj-question-con, #fj-category-con {
+#question-zoom-con, #answer-zoom-con, #daily-double-con, #fj-con-con, #fj-question-con, #fj-category-con {
     position: absolute;
     top: 0;
     left: 0;
@@ -124,7 +128,11 @@
     display: none;
 }
 
-#big-question-text, #dd-text, #fj-q-text, #fj-title, #fj-category-title {
+#question-zoom-con {
+    z-index: 2;
+}
+
+#big-question-text, #big-answer-text, #dd-text, #fj-q-text, #fj-title, #fj-category-title {
     color: white;
     font-size: 60px;
     display: flex;
@@ -177,8 +185,4 @@
         background-color: gold;
         color: blue;
     }
-}
-
-#gambit, #griss, #lesbian, #princess, #dragon, #eod, #song, #bath {
-    font-size: 9px;
 }

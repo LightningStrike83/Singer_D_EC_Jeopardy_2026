@@ -2,6 +2,7 @@ export function mainFunctions() {
     const categoryTitles = document.querySelectorAll(".category-title-con")
     const questionCon = document.querySelectorAll(".question-text-con")
     const zoomCon = document.querySelector("#question-zoom-con")
+    const zoomAnswerCon = document.querySelector("#answer-zoom-con")
     const nameSubmit = document.querySelectorAll(".name-submit")
     const moneySubmit = document.querySelectorAll(".money-submit")
     const closeButton = document.querySelectorAll(".close-button")
@@ -46,14 +47,18 @@ export function mainFunctions() {
         const bigQuestion = document.querySelector("#big-question-text")
         const dd = this.dataset.dailydouble
         const dailyDouble = document.querySelector("#daily-double-con")
+        const answer = this.querySelector(".answer-text")
+        const bigAnswer = document.querySelector("#big-answer-text")
         
         value.style.display = "none"
 
         bigQuestion.innerHTML = question.innerHTML
+        bigAnswer.innerHTML = answer.innerHTML
 
         zoomCon.style.display = "grid"
+        zoomAnswerCon.style.display = "grid"
 
-        console.log(this)
+        console.log(zoomAnswerCon)
 
         if (dd === "dd") {
             dailyDouble.style.display = "grid"
